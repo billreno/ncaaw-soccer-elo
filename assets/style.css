@@ -207,19 +207,9 @@ svg { max-width: 100%; }
 .coach-table th { min-width: 64px; max-width: 104px; }
 .coach-mark { color: #9a9a9a; font-size: 12px; }
 
-/* Billy t219u: slider + conference menu under the main-page chart. */
-.home-filter { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 22px; max-width: 640px; margin: 12px auto 4px; text-align: center; }
-.home-slider { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; color: #111; }
-.home-slider-label { font-weight: 600; white-space: nowrap; }
-.home-slider input[type="range"] { width: 200px; max-width: 46vw; accent-color: #111; height: 28px; margin: 0; }
-.home-slider-val { min-width: 2.2ch; text-align: left; font-variant-numeric: tabular-nums; color: #111; }
-.dd-conf { width: 180px; max-width: 100%; }
-.dd-conf .select { align-items: center; }
-@media (pointer: coarse), (max-width: 640px) { .dd-conf select { min-height: 40px; } .home-slider input[type="range"] { height: 40px; } }
-
-/* Billy t227u: the Min. Minutes slider (Biggest Gap Above Team and the other min-minutes sliders) is centered with its label and readout. */
-.min-slider { justify-content: center; margin-left: auto; margin-right: auto; text-align: center; width: 100%; }
-.min-slider input[type="range"] { flex: 0 1 240px; }
-.min-slider .min-val { text-align: left; }
-@media (pointer: coarse), (max-width: 640px) { .min-slider input[type="range"] { min-height: 40px; } }
-@media (max-width: 640px) { .min-slider { gap: 6px 10px; } .min-slider input[type="range"] { flex: 0 1 190px; min-width: 120px; } .min-slider .min-val { min-width: 3ch; } }
+/* Bill t221u: coach-page peer graphs */
+.pc-wrap { width: 100%; max-width: 720px; margin: 0 auto; }
+.pc-svg { width: 100%; height: auto; display: block; cursor: crosshair; touch-action: pan-y; }
+.pc-ax { font-size: 11px; fill: #777; }
+.pc-read { text-align: center; font-size: 13px; color: #444; min-height: 20px; margin: 4px 0 0; }
+@media (max-width: 640px) { .pc-ax { font-size: 18px; } }
