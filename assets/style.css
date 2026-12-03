@@ -54,6 +54,14 @@ svg { max-width: 100%; }
 }
 
 .topbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin: 0 0 20px; padding-right: 0; }
+.main-controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 16px; }
+.main-controls .tabs { flex: 0 0 auto; padding-bottom: 6px; }
+.main-controls .dd240 { flex: 0 1 240px; }
+@media (max-width: 640px) {
+  .main-controls { gap: 8px 12px; }
+  .main-controls .tabs { padding-bottom: 6px; }
+  .main-controls .dd240 { flex: 1 1 100%; max-width: 240px; }
+}
 .search { position: relative; flex: 1 1 280px; max-width: 420px; }
 .search-input { width: 100%; font: inherit; font-size: 14px; color: #111; background: #fff; border: 1px solid rgba(0,0,0,0.25); border-radius: 999px; padding: 8px 14px; }
 .search-list { position: absolute; z-index: 60; left: 0; right: 0; top: calc(100% + 4px); margin: 0; padding: 4px; list-style: none; background: #fff; border: 1px solid rgba(0,0,0,0.18); border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.12); max-height: 360px; overflow-y: auto; }
