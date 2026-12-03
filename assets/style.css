@@ -213,3 +213,24 @@ svg { max-width: 100%; }
 .pc-ax { font-size: 11px; fill: #777; }
 .pc-read { text-align: center; font-size: 13px; color: #444; min-height: 20px; margin: 4px 0 0; }
 @media (max-width: 640px) { .pc-ax { font-size: 18px; } }
+
+
+/* Billy t232u: center the Min. Minutes slider (Biggest Gap Above Team and the other min-minutes sliders) with its label and readout; keep position chips and show-more rows centered. */
+.section-body > .min-slider, .min-slider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  margin: 4px auto 16px;
+  max-width: 480px;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+}
+.leader-controls .min-slider { margin: 4px auto 0; max-width: 480px; }
+.min-slider input[type="range"] { flex: 0 1 240px; }
+.min-slider .min-val { text-align: left; }
+.pos-filters, .more-row { display: flex; justify-content: center; flex-wrap: wrap; width: 100%; margin-left: auto; margin-right: auto; text-align: center; }
+@media (pointer: coarse), (max-width: 640px) { .min-slider input[type="range"] { min-height: 40px; } }
+@media (max-width: 640px) { .min-slider { gap: 6px 10px; } .min-slider input[type="range"] { flex: 0 1 190px; min-width: 120px; } .min-slider .min-val { min-width: 3ch; } }
