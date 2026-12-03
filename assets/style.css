@@ -111,3 +111,6 @@ svg { max-width: 100%; }
 }
 
 .elo-conf-band { pointer-events: none; }
+.est-toggle { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; margin: 4px 0 14px; font-size: 13px; color: #555; }
+.est-toggle label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; color: #222; }
+.est-note { color: #777; }
