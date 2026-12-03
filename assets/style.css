@@ -76,7 +76,10 @@ svg { max-width: 100%; }
 .season-table th, .season-table td, .leaders th, .leaders td { padding: 8px 6px !important; font-size: 13px !important; }
 .season-table th, .leaders th { white-space: normal !important; line-height: 16px !important; }
 
-.subtabs { margin: 16px 0 8px; }
+.subtabs { margin: 0 0 12px; }
+.leader-controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 20px; margin: 0 0 16px; }
+.leader-controls .dd240 { flex: 0 0 auto; }
+.leader-controls .min-slider { flex: 1 1 260px; max-width: 480px; margin: 0; }
 .more-row { display: flex; justify-content: center; margin: 12px 0 4px; }
 
 .leaders h3 { text-align: center !important; }
