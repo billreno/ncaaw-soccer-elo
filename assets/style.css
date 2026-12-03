@@ -92,18 +92,18 @@ svg { max-width: 100%; }
 .min-slider input[type="range"] { flex: 1 1 200px; min-width: 160px; accent-color: #111; }
 .min-slider .min-val { font-size: 14px; color: #111; min-width: 3.5ch; font-variant-numeric: tabular-nums; }
 
-/* Highlight the column each leaderboard is ranked by (Billy V t221u). */
-.leaders .rank-col-2 th:nth-child(2), .leaders .rank-col-2 td:nth-child(2),
-.leaders .rank-col-3 th:nth-child(3), .leaders .rank-col-3 td:nth-child(3),
-.leaders .rank-col-4 th:nth-child(4), .leaders .rank-col-4 td:nth-child(4),
-.leaders .rank-col-5 th:nth-child(5), .leaders .rank-col-5 td:nth-child(5),
-.leaders .rank-col-6 th:nth-child(6), .leaders .rank-col-6 td:nth-child(6),
-.leaders .rank-col-7 th:nth-child(7), .leaders .rank-col-7 td:nth-child(7),
-.leaders .rank-col-8 th:nth-child(8), .leaders .rank-col-8 td:nth-child(8),
-.leaders .rank-col-9 th:nth-child(9), .leaders .rank-col-9 td:nth-child(9),
-.leaders .rank-col-10 th:nth-child(10), .leaders .rank-col-10 td:nth-child(10),
-.leaders .rank-col-11 th:nth-child(11), .leaders .rank-col-11 td:nth-child(11),
-.leaders .rank-col-12 th:nth-child(12), .leaders .rank-col-12 td:nth-child(12) {
+/* Highlight the column a table is ranked or sorted by (Billy V t221u; school tables t86u). */
+.rank-col-2 th:nth-child(2), .rank-col-2 td:nth-child(2),
+.rank-col-3 th:nth-child(3), .rank-col-3 td:nth-child(3),
+.rank-col-4 th:nth-child(4), .rank-col-4 td:nth-child(4),
+.rank-col-5 th:nth-child(5), .rank-col-5 td:nth-child(5),
+.rank-col-6 th:nth-child(6), .rank-col-6 td:nth-child(6),
+.rank-col-7 th:nth-child(7), .rank-col-7 td:nth-child(7),
+.rank-col-8 th:nth-child(8), .rank-col-8 td:nth-child(8),
+.rank-col-9 th:nth-child(9), .rank-col-9 td:nth-child(9),
+.rank-col-10 th:nth-child(10), .rank-col-10 td:nth-child(10),
+.rank-col-11 th:nth-child(11), .rank-col-11 td:nth-child(11),
+.rank-col-12 th:nth-child(12), .rank-col-12 td:nth-child(12) {
   background: #e7f1fa !important;
 }
 
