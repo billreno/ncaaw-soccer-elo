@@ -114,3 +114,17 @@ svg { max-width: 100%; }
 .est-toggle { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; margin: 4px 0 14px; font-size: 13px; color: #555; }
 .est-toggle label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; color: #222; }
 .est-note { color: #777; }
+
+/* Billy t166u/t167u: titles and headings are centered across the site; the footnote under History tables is italic + centered. */
+.page-head { text-align: center; padding-left: 124px; }
+.page-title, .page-summary { text-align: center; }
+.section-head { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; column-gap: 12px; }
+.section-head .section-title { grid-column: 2; text-align: center; }
+.section-head .section-actions { grid-column: 3; justify-self: end; }
+.footnote { font-style: italic; text-align: center; max-width: none; }
+@media (max-width: 640px) {
+  .page-head { padding: 34px 0 0; }
+}
+.subtabs { justify-content: center; }
+.layout.nosb { display: block; }
+.layout.nosb .main { width: 100%; max-width: 100%; margin: 0 auto; }
