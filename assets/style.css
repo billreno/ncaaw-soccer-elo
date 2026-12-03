@@ -162,3 +162,37 @@ svg { max-width: 100%; }
 .search.is-open .search-input { padding-left: 36px; }
 .search-all { justify-content: center; font-weight: 600; border-top: 1px solid rgba(0,0,0,0.08); margin-top: 4px; border-radius: 0 0 8px 8px; }
 .search-all .search-name { text-align: center; }
+
+/* Billy t206u: top-level navigation (Ratings / Leaderboard, and any further tabs in the same bar) are rounded outlined pills like the Search button. */
+.tabs:not(.subtabs) { gap: 8px; flex-wrap: wrap; justify-content: center; align-items: center; }
+.tabs:not(.subtabs) .tab { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; font-size: 14px; line-height: 20px; color: #111; background: #fff; border: 1px solid rgba(0,0,0,0.25); border-radius: 999px; padding: 7px 16px; cursor: pointer; transition: background-color .12s, border-color .12s, color .12s; -webkit-tap-highlight-color: transparent; }
+.tabs:not(.subtabs) .tab:hover { background: #f5f5f6; border-color: rgba(0,0,0,0.4); }
+.tabs:not(.subtabs) .tab.on { color: #fff; background: #111; border-color: #111; font-weight: 600; }
+.tabs:not(.subtabs) .tab.on:hover { background: #111; border-color: #111; }
+.tabs:not(.subtabs) .tab:focus-visible, .search-btn:focus-visible { outline: 2px solid #2563EB; outline-offset: 2px; }
+@media (pointer: coarse), (max-width: 640px) {
+  .tabs:not(.subtabs) .tab, .search-btn { min-height: 40px; }
+}
+
+/* Billy t207u: school filter under the Conferences chart. */
+.conf-filter { max-width: 760px; margin: 14px auto 6px; text-align: center; }
+.conf-filter-title { margin: 0 0 8px; font-size: 14px; line-height: 20px; color: #111; font-weight: 600; text-align: center; }
+.conf-filter-count { font-weight: 400; color: #777; margin-left: 6px; }
+.conf-filter-quick { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.conf-filter-pills { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+.conf-quick, .conf-pill { display: inline-flex; align-items: center; justify-content: center; gap: 7px; box-sizing: border-box; font: inherit; font-size: 14px; line-height: 20px; color: #111; background: #fff; border: 1px solid rgba(0,0,0,0.25); border-radius: 999px; padding: 6px 14px; cursor: pointer; transition: background-color .12s, border-color .12s; -webkit-tap-highlight-color: transparent; }
+.conf-quick:hover, .conf-pill:hover { background: #f5f5f6; border-color: rgba(0,0,0,0.4); }
+.conf-quick[aria-pressed="true"] { background: #111; color: #fff; border-color: #111; }
+.conf-pill.on { border-color: rgba(0,0,0,0.55); background: #f0f1f4; font-weight: 600; }
+.conf-pill:not(.on) { color: #666; }
+.conf-dot { width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.25); flex: none; }
+.conf-pill.on .conf-dot { border-color: transparent; }
+.conf-empty { text-align: center; color: #777; margin: 24px 0; }
+@media (pointer: coarse), (max-width: 640px) { .conf-quick, .conf-pill { min-height: 40px; } }
+
+/* Billy t208u: narrow, centered year dropdown on the team page (no visible label). */
+.dd-year { width: 130px; max-width: 100%; margin-left: auto; margin-right: auto; }
+.dd-year .select { align-items: center; }
+.dd-year select { padding: 7px 28px 7px 12px; background-position: right 10px center; }
+@media (pointer: coarse), (max-width: 640px) { .dd-year select { min-height: 40px; } }
+.leader-controls .dd-year { flex: 0 0 130px; }
