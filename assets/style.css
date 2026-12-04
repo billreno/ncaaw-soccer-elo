@@ -852,3 +852,8 @@ svg { max-width: 100%; }
 .pc-ax { font-size: 11px; fill: #777; }
 .pc-read { text-align: center; font-size: 13px; color: #444; min-height: 20px; margin: 4px 0 0; }
 @media (max-width: 640px) { .pc-ax { font-size: 18px; } }
+
+/* Bill t55u: seasons/games without box scores */
+.box-note { color: #777; font-size: 12.5px; text-align: center; margin: 6px auto 8px; max-width: none; }
+.box-note::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 99px; border: 1.5px solid #aaa; margin-right: 6px; vertical-align: 1px; }
+.box-notes { margin: 4px 0 8px; }
