@@ -197,6 +197,112 @@ svg { max-width: 100%; }
 @media (pointer: coarse), (max-width: 640px) { .dd-year select { min-height: 40px; } }
 .leader-controls .dd-year { flex: 0 0 130px; }
 
+
+/* Bill t252u: compact, refined programs-shown slider and conference menu under the main-page chart. */
+.home-filter { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 20px; max-width: 640px; width: 100%; margin: 12px auto 6px; text-align: center; }
+.home-slider { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: #111; max-width: 100%; }
+.home-slider-label { font-weight: 600; font-size: 13px; line-height: 18px; letter-spacing: -0.01em; white-space: nowrap; color: #222; }
+.home-slider input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 168px;
+  max-width: 38vw;
+  height: 28px;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  background-image: linear-gradient(#111, #111), linear-gradient(#e3e3e5, #e3e3e5);
+  background-size: var(--home-pct, 0%) 4px, 100% 4px;
+  background-repeat: no-repeat, no-repeat;
+  background-position: left center, left center;
+  cursor: pointer;
+  vertical-align: middle;
+}
+.home-slider input[type="range"]::-webkit-slider-runnable-track { height: 4px; background: transparent; border: none; border-radius: 999px; }
+.home-slider input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -5px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.16), 0 1px 2px rgba(0,0,0,0.18);
+  cursor: grab;
+}
+.home-slider input[type="range"]::-moz-range-track { height: 4px; background: #e3e3e5; border: none; border-radius: 999px; }
+.home-slider input[type="range"]::-moz-range-progress { height: 4px; background: #111; border: none; border-radius: 999px; }
+.home-slider input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.16), 0 1px 2px rgba(0,0,0,0.18);
+  cursor: grab;
+}
+.home-slider input[type="range"]:focus { outline: none; }
+.home-slider input[type="range"]:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 3px rgba(37,99,235,0.35), 0 0 0 1px rgba(0,0,0,0.16); }
+.home-slider input[type="range"]:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 3px rgba(37,99,235,0.35), 0 0 0 1px rgba(0,0,0,0.16); }
+.home-slider-val {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.15em;
+  height: 22px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: #111;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  letter-spacing: 0;
+}
+.home-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  flex: none;
+  font: inherit;
+  font-size: 15px;
+  line-height: 1;
+  color: #111;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.2);
+  border-radius: 50%;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.home-step:hover:not(:disabled) { background: #f5f5f6; border-color: rgba(0,0,0,0.4); }
+.home-step:disabled { opacity: 0.32; cursor: default; }
+.home-step:focus-visible { outline: 2px solid #2563EB; outline-offset: 2px; }
+.dd-conf { width: fit-content; max-width: min(220px, 100%); margin: 0; flex: 0 1 auto; }
+.dd-conf .select { align-items: center; width: auto; max-width: 100%; }
+.dd-conf select {
+  width: auto;
+  min-width: 10.5em;
+  max-width: 220px;
+  padding: 6px 28px 6px 12px;
+  background-position: right 10px center;
+  font-size: 13px;
+  line-height: 18px;
+  border-radius: 999px;
+}
+@media (pointer: coarse), (max-width: 640px) {
+  .home-slider { gap: 6px; }
+  .home-slider input[type="range"] { height: 40px; max-width: 42vw; width: 150px; }
+  .home-step { width: 32px; height: 32px; font-size: 18px; }
+  .home-slider-val { height: 28px; min-width: 2.3em; font-size: 13px; }
+  .dd-conf select { min-height: 40px; padding-top: 8px; padding-bottom: 8px; }
+}
+
 /* Bill t168u/t180u: Coaches tab */
 .coach-controls { display: flex; justify-content: center; align-items: flex-end; flex-wrap: wrap; gap: 10px 18px; margin: 0 0 14px; }
 .coach-controls .toggle { align-self: flex-end; padding-bottom: 8px; }
@@ -213,7 +319,6 @@ svg { max-width: 100%; }
 .pc-ax { font-size: 11px; fill: #777; }
 .pc-read { text-align: center; font-size: 13px; color: #444; min-height: 20px; margin: 4px 0 0; }
 @media (max-width: 640px) { .pc-ax { font-size: 18px; } }
-
 
 /* Billy t232u: center the Min. Minutes slider (Biggest Gap Above Team and the other min-minutes sliders) with its label and readout; keep position chips and show-more rows centered. */
 .section-body > .min-slider, .min-slider {
