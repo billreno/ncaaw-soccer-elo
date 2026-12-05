@@ -115,6 +115,9 @@ svg { max-width: 100%; }
 .est-toggle label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; color: #222; }
 .est-note { color: #777; }
 
+/* Bill t121u: projected minutes next to boxed minutes on a player page */
+.min-est { font-style: italic; color: #9a9a9a; }
+
 /* Billy t166u/t167u: titles and headings are centered across the site; the footnote under History tables is italic + centered. */
 .page-head { text-align: center; padding-left: 124px; }
 .page-title, .page-summary { text-align: center; }
