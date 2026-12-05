@@ -115,11 +115,14 @@ svg { max-width: 100%; }
 .est-toggle label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; color: #222; }
 .est-note { color: #777; }
 
-/* Bill t121u/t123u/t124u / t138u / t141u: est. line is cell-size, absolutely above the main minutes figure so the number stays on the row baseline. */
+/* Bill t121u/t123u/t124u / t138u / t141u / t147u: est. line is 90% of cell size (10% smaller than t138u), absolutely above the main minutes figure so the number stays on the row baseline. */
 .min-stack { position: relative; display: inline-block; vertical-align: baseline; }
-.min-est { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); font-style: italic; color: #9a9a9a; font-size: 100%; line-height: 1.1; white-space: nowrap; padding-bottom: 1px; }
+.min-est { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); font-style: italic; color: #9a9a9a; font-size: 90%; line-height: 1.1; white-space: nowrap; padding-bottom: 1px; }
 .season-table td { vertical-align: baseline !important; padding-top: 24px !important; }
 p.text:has(.min-stack) { padding-top: 24px; }
+
+/* Bill t146u: leftover missing-season Elo changes, title lists them */
+.ms-more { color: #666; cursor: help; }
 
 /* Billy t166u/t167u: titles and headings are centered across the site; the footnote under History tables is italic + centered. */
 .page-head { text-align: center; padding-left: 124px; }
