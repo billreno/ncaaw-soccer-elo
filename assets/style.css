@@ -121,8 +121,8 @@ svg { max-width: 100%; }
 .season-table td { vertical-align: baseline !important; padding-top: 24px !important; }
 p.text:has(.min-stack) { padding-top: 24px; }
 
-/* Bill t146u: leftover missing-season Elo changes, title lists them */
-.ms-more { color: #666; cursor: help; }
+/* Bill t151u: within-season Elo change (no prior season) */
+.elo-within { cursor: help; border-bottom: 1px dotted #999; }
 
 /* Billy t166u/t167u: titles and headings are centered across the site; the footnote under History tables is italic + centered. */
 .page-head { text-align: center; padding-left: 124px; }
@@ -866,3 +866,7 @@ p.text:has(.min-stack) { padding-top: 24px; }
 .box-note { color: #777; font-size: 12.5px; text-align: center; margin: 6px auto 8px; max-width: none; }
 .box-note::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 99px; border: 1.5px solid #aaa; margin-right: 6px; vertical-align: 1px; }
 .box-notes { margin: 4px 0 8px; }
+/* Bill t152u: Random pill directly right of Search */
+.search-and-random { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
+.search-and-random .search.is-open { flex: 1 1 240px; max-width: 420px; }
+@media (max-width: 640px) { .search-and-random { flex: 1 1 100%; } .search-and-random .search.is-open { flex: 1 1 auto; max-width: none; } }
