@@ -870,3 +870,14 @@ p.text:has(.min-stack) { padding-top: 24px; }
 .search-and-random { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
 .search-and-random .search.is-open { flex: 1 1 240px; max-width: 420px; }
 @media (max-width: 640px) { .search-and-random { flex: 1 1 100%; } .search-and-random .search.is-open { flex: 1 1 auto; max-width: none; } }
+
+/* Awards Checklist (Bill t658u) */
+.awck-summary { text-align: center; font-size: 13px; line-height: 20px; color: #333; margin: 0 0 12px; }
+.awck-tiers { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 16px; color: #666; margin-top: 2px; }
+.awck-tiers b { color: #111; font-weight: 600; }
+.awck-badge { display: inline-block; font-size: 12px; line-height: 16px; padding: 1px 10px; border-radius: 999px; border: 1px solid rgba(0,0,0,0.25); color: #666; background: #fff; }
+.awck-badge.awck-partial { border-color: #c9a13b; color: #8a6d1d; background: #fbf6e6; }
+.awck-badge.awck-done { border-color: #059669; color: #fff; background: #059669; }
+.awck-how { max-width: 66ch; margin: 14px auto 0; font-size: 13px; line-height: 20px; color: #666; }
+.awck-how summary { cursor: pointer; text-align: center; }
+.awck-how ul { margin: 8px 0 0; padding-left: 18px; }
