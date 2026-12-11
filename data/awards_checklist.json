@@ -2,7 +2,7 @@
  "version": 1,
  "formula": "score = expected_elo - year",
  "years": [
-  1982,
+  1980,
   2026
  ],
  "tiers": {
@@ -58,6 +58,30 @@
  ],
  "items": [
   {
+   "year": 1980,
+   "tier": "POTY",
+   "label": "1980 POTY",
+   "expected_elo": 2103,
+   "score": 123,
+   "status": "todo",
+   "matched": null,
+   "total": null,
+   "notes": "",
+   "rank": 1
+  },
+  {
+   "year": 1981,
+   "tier": "POTY",
+   "label": "1981 POTY",
+   "expected_elo": 2103,
+   "score": 122,
+   "status": "todo",
+   "matched": null,
+   "total": null,
+   "notes": "",
+   "rank": 2
+  },
+  {
    "year": 1982,
    "tier": "POTY",
    "label": "1982 POTY",
@@ -67,7 +91,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 1
+   "rank": 3
   },
   {
    "year": 1983,
@@ -79,7 +103,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 2
+   "rank": 4
   },
   {
    "year": 1984,
@@ -91,7 +115,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 3
+   "rank": 5
   },
   {
    "year": 1985,
@@ -103,7 +127,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 4
+   "rank": 6
   },
   {
    "year": 1986,
@@ -115,7 +139,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 5
+   "rank": 7
   },
   {
    "year": 1987,
@@ -127,7 +151,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 6
+   "rank": 8
   },
   {
    "year": 1988,
@@ -139,7 +163,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 7
+   "rank": 9
   },
   {
    "year": 1989,
@@ -151,7 +175,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 8
+   "rank": 10
   },
   {
    "year": 1990,
@@ -163,7 +187,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 9
+   "rank": 11
   },
   {
    "year": 1991,
@@ -175,7 +199,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 10
+   "rank": 12
   },
   {
    "year": 1992,
@@ -187,7 +211,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 11
+   "rank": 13
   },
   {
    "year": 1993,
@@ -199,7 +223,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 12
+   "rank": 14
   },
   {
    "year": 1994,
@@ -211,7 +235,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 13
+   "rank": 15
   },
   {
    "year": 1995,
@@ -223,7 +247,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 14
+   "rank": 16
   },
   {
    "year": 1996,
@@ -235,7 +259,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 15
+   "rank": 17
   },
   {
    "year": 1997,
@@ -247,7 +271,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 16
+   "rank": 18
   },
   {
    "year": 1998,
@@ -259,7 +283,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 17
+   "rank": 19
   },
   {
    "year": 1999,
@@ -271,7 +295,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 18
+   "rank": 20
   },
   {
    "year": 2000,
@@ -283,7 +307,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 19
+   "rank": 21
   },
   {
    "year": 2001,
@@ -295,7 +319,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 20
+   "rank": 22
   },
   {
    "year": 2002,
@@ -307,7 +331,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 21
+   "rank": 23
   },
   {
    "year": 2003,
@@ -319,7 +343,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 22
+   "rank": 24
   },
   {
    "year": 2004,
@@ -331,7 +355,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 23
+   "rank": 25
   },
   {
    "year": 2005,
@@ -343,7 +367,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 24
+   "rank": 26
   },
   {
    "year": 2006,
@@ -355,7 +379,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 25
+   "rank": 27
   },
   {
    "year": 2007,
@@ -367,7 +391,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 26
+   "rank": 28
   },
   {
    "year": 2008,
@@ -379,7 +403,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 27
+   "rank": 29
   },
   {
    "year": 2009,
@@ -391,7 +415,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 28
+   "rank": 30
   },
   {
    "year": 2010,
@@ -403,7 +427,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 29
+   "rank": 31
   },
   {
    "year": 2011,
@@ -415,7 +439,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 30
+   "rank": 32
   },
   {
    "year": 2012,
@@ -427,7 +451,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 31
+   "rank": 33
   },
   {
    "year": 2013,
@@ -439,7 +463,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 32
+   "rank": 34
   },
   {
    "year": 2014,
@@ -451,7 +475,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 33
+   "rank": 35
   },
   {
    "year": 2015,
@@ -463,7 +487,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 34
+   "rank": 36
   },
   {
    "year": 2016,
@@ -475,7 +499,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 35
+   "rank": 37
   },
   {
    "year": 2017,
@@ -487,7 +511,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 36
+   "rank": 38
   },
   {
    "year": 2018,
@@ -499,7 +523,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 37
+   "rank": 39
   },
   {
    "year": 2019,
@@ -511,7 +535,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 38
+   "rank": 40
   },
   {
    "year": 2020,
@@ -523,7 +547,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 39
+   "rank": 41
   },
   {
    "year": 2021,
@@ -535,7 +559,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 40
+   "rank": 42
   },
   {
    "year": 2022,
@@ -547,7 +571,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 41
+   "rank": 43
   },
   {
    "year": 2023,
@@ -559,7 +583,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 42
+   "rank": 44
   },
   {
    "year": 2024,
@@ -571,7 +595,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 43
+   "rank": 45
   },
   {
    "year": 2025,
@@ -583,7 +607,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 44
+   "rank": 46
   },
   {
    "year": 2026,
@@ -595,7 +619,31 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 45
+   "rank": 47
+  },
+  {
+   "year": 1980,
+   "tier": "All-Americans",
+   "label": "1980 All-Americans",
+   "expected_elo": 1914,
+   "score": -66,
+   "status": "todo",
+   "matched": null,
+   "total": null,
+   "notes": "",
+   "rank": 48
+  },
+  {
+   "year": 1981,
+   "tier": "All-Americans",
+   "label": "1981 All-Americans",
+   "expected_elo": 1914,
+   "score": -67,
+   "status": "todo",
+   "matched": null,
+   "total": null,
+   "notes": "",
+   "rank": 49
   },
   {
    "year": 1982,
@@ -607,7 +655,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 46
+   "rank": 50
   },
   {
    "year": 1983,
@@ -619,7 +667,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 47
+   "rank": 51
   },
   {
    "year": 1984,
@@ -631,7 +679,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 48
+   "rank": 52
   },
   {
    "year": 1985,
@@ -643,7 +691,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 49
+   "rank": 53
   },
   {
    "year": 1986,
@@ -655,7 +703,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 50
+   "rank": 54
   },
   {
    "year": 1987,
@@ -667,7 +715,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 51
+   "rank": 55
   },
   {
    "year": 1988,
@@ -679,7 +727,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 52
+   "rank": 56
   },
   {
    "year": 1989,
@@ -691,7 +739,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 53
+   "rank": 57
   },
   {
    "year": 1990,
@@ -703,7 +751,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 54
+   "rank": 58
   },
   {
    "year": 1991,
@@ -715,7 +763,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 55
+   "rank": 59
   },
   {
    "year": 1992,
@@ -727,7 +775,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 56
+   "rank": 60
   },
   {
    "year": 1993,
@@ -739,7 +787,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 57
+   "rank": 61
   },
   {
    "year": 1994,
@@ -751,7 +799,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 58
+   "rank": 62
   },
   {
    "year": 1995,
@@ -763,7 +811,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 59
+   "rank": 63
   },
   {
    "year": 1996,
@@ -775,7 +823,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 60
+   "rank": 64
   },
   {
    "year": 1997,
@@ -787,7 +835,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 61
+   "rank": 65
   },
   {
    "year": 1998,
@@ -799,7 +847,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 62
+   "rank": 66
   },
   {
    "year": 1999,
@@ -811,7 +859,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 63
+   "rank": 67
   },
   {
    "year": 2000,
@@ -823,7 +871,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 64
+   "rank": 68
   },
   {
    "year": 2001,
@@ -835,7 +883,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 65
+   "rank": 69
   },
   {
    "year": 2002,
@@ -847,7 +895,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 66
+   "rank": 70
   },
   {
    "year": 2003,
@@ -859,7 +907,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 67
+   "rank": 71
   },
   {
    "year": 2004,
@@ -871,7 +919,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 68
+   "rank": 72
   },
   {
    "year": 2005,
@@ -883,7 +931,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 69
+   "rank": 73
   },
   {
    "year": 2006,
@@ -895,7 +943,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 70
+   "rank": 74
   },
   {
    "year": 2007,
@@ -907,7 +955,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 71
+   "rank": 75
   },
   {
    "year": 2008,
@@ -919,7 +967,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 72
+   "rank": 76
   },
   {
    "year": 2009,
@@ -931,7 +979,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 73
+   "rank": 77
   },
   {
    "year": 2010,
@@ -943,7 +991,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 74
+   "rank": 78
   },
   {
    "year": 2011,
@@ -955,7 +1003,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 75
+   "rank": 79
   },
   {
    "year": 2012,
@@ -967,7 +1015,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 76
+   "rank": 80
   },
   {
    "year": 2013,
@@ -979,7 +1027,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 77
+   "rank": 81
   },
   {
    "year": 2014,
@@ -991,7 +1039,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 78
+   "rank": 82
   },
   {
    "year": 2015,
@@ -1003,7 +1051,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 79
+   "rank": 83
   },
   {
    "year": 2016,
@@ -1015,7 +1063,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 80
+   "rank": 84
   },
   {
    "year": 2017,
@@ -1027,7 +1075,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 81
+   "rank": 85
   },
   {
    "year": 2018,
@@ -1039,7 +1087,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 82
+   "rank": 86
   },
   {
    "year": 2019,
@@ -1051,7 +1099,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 83
+   "rank": 87
   },
   {
    "year": 2020,
@@ -1063,7 +1111,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 84
+   "rank": 88
   },
   {
    "year": 2021,
@@ -1075,7 +1123,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 85
+   "rank": 89
   },
   {
    "year": 2022,
@@ -1087,7 +1135,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 86
+   "rank": 90
   },
   {
    "year": 2023,
@@ -1099,7 +1147,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 87
+   "rank": 91
   },
   {
    "year": 2024,
@@ -1111,7 +1159,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 88
+   "rank": 92
   },
   {
    "year": 2025,
@@ -1123,7 +1171,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 89
+   "rank": 93
   },
   {
    "year": 2026,
@@ -1135,7 +1183,31 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 90
+   "rank": 94
+  },
+  {
+   "year": 1980,
+   "tier": "All-Regions",
+   "label": "1980 All-Regions",
+   "expected_elo": 1745,
+   "score": -235,
+   "status": "todo",
+   "matched": null,
+   "total": null,
+   "notes": "",
+   "rank": 95
+  },
+  {
+   "year": 1981,
+   "tier": "All-Regions",
+   "label": "1981 All-Regions",
+   "expected_elo": 1745,
+   "score": -236,
+   "status": "todo",
+   "matched": null,
+   "total": null,
+   "notes": "",
+   "rank": 96
   },
   {
    "year": 1982,
@@ -1147,7 +1219,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 91
+   "rank": 97
   },
   {
    "year": 1983,
@@ -1159,7 +1231,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 92
+   "rank": 98
   },
   {
    "year": 1984,
@@ -1171,7 +1243,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 93
+   "rank": 99
   },
   {
    "year": 1985,
@@ -1183,7 +1255,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 94
+   "rank": 100
   },
   {
    "year": 1986,
@@ -1195,7 +1267,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 95
+   "rank": 101
   },
   {
    "year": 1987,
@@ -1207,7 +1279,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 96
+   "rank": 102
   },
   {
    "year": 1988,
@@ -1219,7 +1291,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 97
+   "rank": 103
   },
   {
    "year": 1989,
@@ -1231,7 +1303,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 98
+   "rank": 104
   },
   {
    "year": 1990,
@@ -1243,7 +1315,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 99
+   "rank": 105
   },
   {
    "year": 1991,
@@ -1255,7 +1327,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 100
+   "rank": 106
   },
   {
    "year": 1992,
@@ -1267,7 +1339,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 101
+   "rank": 107
   },
   {
    "year": 1993,
@@ -1279,7 +1351,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 102
+   "rank": 108
   },
   {
    "year": 1994,
@@ -1291,7 +1363,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 103
+   "rank": 109
   },
   {
    "year": 1995,
@@ -1303,7 +1375,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 104
+   "rank": 110
   },
   {
    "year": 1996,
@@ -1315,7 +1387,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 105
+   "rank": 111
   },
   {
    "year": 1997,
@@ -1327,7 +1399,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 106
+   "rank": 112
   },
   {
    "year": 1998,
@@ -1339,7 +1411,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 107
+   "rank": 113
   },
   {
    "year": 1999,
@@ -1351,7 +1423,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 108
+   "rank": 114
   },
   {
    "year": 2000,
@@ -1363,7 +1435,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 109
+   "rank": 115
   },
   {
    "year": 2001,
@@ -1375,7 +1447,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 110
+   "rank": 116
   },
   {
    "year": 2002,
@@ -1387,7 +1459,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 111
+   "rank": 117
   },
   {
    "year": 2003,
@@ -1399,7 +1471,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 112
+   "rank": 118
   },
   {
    "year": 2004,
@@ -1411,7 +1483,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 113
+   "rank": 119
   },
   {
    "year": 2005,
@@ -1423,7 +1495,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 114
+   "rank": 120
   },
   {
    "year": 2006,
@@ -1435,7 +1507,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 115
+   "rank": 121
   },
   {
    "year": 2007,
@@ -1447,7 +1519,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 116
+   "rank": 122
   },
   {
    "year": 2008,
@@ -1459,7 +1531,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 117
+   "rank": 123
   },
   {
    "year": 2009,
@@ -1471,7 +1543,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 118
+   "rank": 124
   },
   {
    "year": 2010,
@@ -1483,7 +1555,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 119
+   "rank": 125
   },
   {
    "year": 2011,
@@ -1495,7 +1567,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 120
+   "rank": 126
   },
   {
    "year": 2012,
@@ -1507,7 +1579,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 121
+   "rank": 127
   },
   {
    "year": 2013,
@@ -1519,7 +1591,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 122
+   "rank": 128
   },
   {
    "year": 2014,
@@ -1531,7 +1603,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 123
+   "rank": 129
   },
   {
    "year": 2015,
@@ -1543,7 +1615,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 124
+   "rank": 130
   },
   {
    "year": 2016,
@@ -1555,7 +1627,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 125
+   "rank": 131
   },
   {
    "year": 2017,
@@ -1567,7 +1639,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 126
+   "rank": 132
   },
   {
    "year": 2018,
@@ -1579,7 +1651,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 127
+   "rank": 133
   },
   {
    "year": 2019,
@@ -1591,7 +1663,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 128
+   "rank": 134
   },
   {
    "year": 2020,
@@ -1603,7 +1675,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 129
+   "rank": 135
   },
   {
    "year": 2021,
@@ -1615,7 +1687,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 130
+   "rank": 136
   },
   {
    "year": 2022,
@@ -1627,7 +1699,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 131
+   "rank": 137
   },
   {
    "year": 2023,
@@ -1639,7 +1711,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 132
+   "rank": 138
   },
   {
    "year": 2024,
@@ -1651,7 +1723,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 133
+   "rank": 139
   },
   {
    "year": 2025,
@@ -1663,7 +1735,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 134
+   "rank": 140
   },
   {
    "year": 2026,
@@ -1675,7 +1747,31 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 135
+   "rank": 141
+  },
+  {
+   "year": 1980,
+   "tier": "All-Conferences",
+   "label": "1980 All-Conferences",
+   "expected_elo": 1626,
+   "score": -354,
+   "status": "todo",
+   "matched": null,
+   "total": null,
+   "notes": "",
+   "rank": 142
+  },
+  {
+   "year": 1981,
+   "tier": "All-Conferences",
+   "label": "1981 All-Conferences",
+   "expected_elo": 1626,
+   "score": -355,
+   "status": "todo",
+   "matched": null,
+   "total": null,
+   "notes": "",
+   "rank": 143
   },
   {
    "year": 1982,
@@ -1687,7 +1783,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 136
+   "rank": 144
   },
   {
    "year": 1983,
@@ -1699,7 +1795,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 137
+   "rank": 145
   },
   {
    "year": 1984,
@@ -1711,7 +1807,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 138
+   "rank": 146
   },
   {
    "year": 1985,
@@ -1723,7 +1819,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 139
+   "rank": 147
   },
   {
    "year": 1986,
@@ -1735,7 +1831,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 140
+   "rank": 148
   },
   {
    "year": 1987,
@@ -1747,7 +1843,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 141
+   "rank": 149
   },
   {
    "year": 1988,
@@ -1759,7 +1855,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 142
+   "rank": 150
   },
   {
    "year": 1989,
@@ -1771,7 +1867,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 143
+   "rank": 151
   },
   {
    "year": 1990,
@@ -1783,7 +1879,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 144
+   "rank": 152
   },
   {
    "year": 1991,
@@ -1795,7 +1891,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 145
+   "rank": 153
   },
   {
    "year": 1992,
@@ -1807,7 +1903,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 146
+   "rank": 154
   },
   {
    "year": 1993,
@@ -1819,7 +1915,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 147
+   "rank": 155
   },
   {
    "year": 1994,
@@ -1831,7 +1927,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 148
+   "rank": 156
   },
   {
    "year": 1995,
@@ -1843,7 +1939,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 149
+   "rank": 157
   },
   {
    "year": 1996,
@@ -1855,7 +1951,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 150
+   "rank": 158
   },
   {
    "year": 1997,
@@ -1867,7 +1963,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 151
+   "rank": 159
   },
   {
    "year": 1998,
@@ -1879,7 +1975,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 152
+   "rank": 160
   },
   {
    "year": 1999,
@@ -1891,7 +1987,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 153
+   "rank": 161
   },
   {
    "year": 2000,
@@ -1903,7 +1999,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 154
+   "rank": 162
   },
   {
    "year": 2001,
@@ -1915,7 +2011,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 155
+   "rank": 163
   },
   {
    "year": 2002,
@@ -1927,7 +2023,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 156
+   "rank": 164
   },
   {
    "year": 2003,
@@ -1939,7 +2035,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 157
+   "rank": 165
   },
   {
    "year": 2004,
@@ -1951,7 +2047,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 158
+   "rank": 166
   },
   {
    "year": 2005,
@@ -1963,7 +2059,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 159
+   "rank": 167
   },
   {
    "year": 2006,
@@ -1975,7 +2071,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 160
+   "rank": 168
   },
   {
    "year": 2007,
@@ -1987,7 +2083,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 161
+   "rank": 169
   },
   {
    "year": 2008,
@@ -1999,7 +2095,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 162
+   "rank": 170
   },
   {
    "year": 2009,
@@ -2011,7 +2107,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 163
+   "rank": 171
   },
   {
    "year": 2010,
@@ -2023,7 +2119,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 164
+   "rank": 172
   },
   {
    "year": 2011,
@@ -2035,7 +2131,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 165
+   "rank": 173
   },
   {
    "year": 2012,
@@ -2047,7 +2143,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 166
+   "rank": 174
   },
   {
    "year": 2013,
@@ -2059,7 +2155,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 167
+   "rank": 175
   },
   {
    "year": 2014,
@@ -2071,7 +2167,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 168
+   "rank": 176
   },
   {
    "year": 2015,
@@ -2083,7 +2179,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 169
+   "rank": 177
   },
   {
    "year": 2016,
@@ -2095,7 +2191,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 170
+   "rank": 178
   },
   {
    "year": 2017,
@@ -2107,7 +2203,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 171
+   "rank": 179
   },
   {
    "year": 2018,
@@ -2119,7 +2215,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 172
+   "rank": 180
   },
   {
    "year": 2019,
@@ -2131,7 +2227,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 173
+   "rank": 181
   },
   {
    "year": 2020,
@@ -2143,7 +2239,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 174
+   "rank": 182
   },
   {
    "year": 2021,
@@ -2155,7 +2251,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 175
+   "rank": 183
   },
   {
    "year": 2022,
@@ -2167,7 +2263,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 176
+   "rank": 184
   },
   {
    "year": 2023,
@@ -2179,7 +2275,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 177
+   "rank": 185
   },
   {
    "year": 2024,
@@ -2191,7 +2287,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 178
+   "rank": 186
   },
   {
    "year": 2025,
@@ -2203,7 +2299,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 179
+   "rank": 187
   },
   {
    "year": 2026,
@@ -2215,7 +2311,7 @@
    "matched": null,
    "total": null,
    "notes": "",
-   "rank": 180
+   "rank": 188
   }
  ]
 }
