@@ -98,10 +98,11 @@ function hsCands(P, tsd, a, b){
 // season (any school) was at ti. (Played-all-years-there is implied by the last-season test.)
 function hsCareerOk(rec,ti){
   let yrs=new Set(),ly=null,lt=new Set();
-  (rec&&rec[5]||[]).forEach(s=>{ if(!s||s.length<2) return; let y=Number(s[0]),t=Number(s[1]); if(!Number.isFinite(y)||!Number.isFinite(t)) return;
-    if(t===ti) yrs.add(y);
+  let xp=(rec&&rec.length>8&&rec[8]&&typeof rec[8]==="object")?rec[8]:null,played=new Set();
+  (rec&&rec[5]||[]).forEach((s,si)=>{ if(!s||s.length<2) return; let y=Number(s[0]),t=Number(s[1]); if(!Number.isFinite(y)||!Number.isFinite(t)) return;
+    if(t===ti){ yrs.add(y); let ok=Number(s[4])>0; if(!ok&&xp){ let a=xp.s&&xp.s[String(si)],b=xp.e&&xp.e[String(si)]; if(Number(a)>0||Number(b)>0) ok=true; } if(ok) played.add(y); }
     if(ly==null||y>ly){ ly=y; lt=new Set([t]); } else if(y===ly) lt.add(t); });
-  return yrs.size>=4||lt.has(ti);
+  return played.size>=2&&(yrs.size>=4||lt.has(ti));
 }
 // rec: player record; returns [peak, year] or null within range at school ti
 function hsPeak(rec, ti, a, b){
@@ -185,7 +186,7 @@ tr.medal-bronze > td { background: rgba(176, 112, 60, 0.18); }
 .conf-table-date { text-align: center; margin: 4px 0 6px; }
 .conf-dot-inline { display: inline-block; width: 8px; height: 8px; border-radius: 99px; margin-right: 6px; vertical-align: middle; }
 .rl-two { display: flex; justify-content: flex-start; }
-.rl-two > span { display: inline-block; box-sizing: border-box; text-align: center; }`}),(0,s.jsx)(v0,{columns:["Season","Record","Games","Elo change","Rating","Rank"],rows:bo,rowClasses:Fi,newestFirst:!0,footnote:(0,s.jsx)("p",{className:"text footnote",children:"* - estimated rating"})})]})}),P?null:(0,s.jsx)(oe,{children:"Loading players\u2026"}),dl.length>0?(0,s.jsxs)(ee,{heading:"Best Players in School History",caption:"Players at 100% confidence who have a 2021\u20132026 rating at this school, ranked by their highest post-game rating in a game for this school. Top 20.",children:[hsSel&&!hsUse?(0,s.jsx)(oe,{children:"Loading\u2026"}):hsSel&&!pl?(0,s.jsx)(oe,{children:"No qualifying players for "+String(hsSel.a)+"\u2013"+String(hsSel.b)+" (players need a confirmed rating, at least 50% of the team's available minutes in a season in that range, and must have played four seasons at this school or finished their college career here)."}):pl?(0,s.jsxs)("div",{className:"best-xi",children:[(0,s.jsx)("style",{children:`.best-xi .best-xi-pitch { aspect-ratio: auto; min-height: 0; }
+.rl-two > span { display: inline-block; box-sizing: border-box; text-align: center; }`}),(0,s.jsx)(v0,{columns:["Season","Record","Games","Elo change","Rating","Rank"],rows:bo,rowClasses:Fi,newestFirst:!0,footnote:(0,s.jsx)("p",{className:"text footnote",children:"* - estimated rating"})})]})}),P?null:(0,s.jsx)(oe,{children:"Loading players\u2026"}),dl.length>0?(0,s.jsxs)(ee,{heading:"Best Players in School History",caption:"Players at 100% confidence who have a 2021\u20132026 rating at this school, ranked by their highest post-game rating in a game for this school. Top 20.",children:[hsSel&&!hsUse?(0,s.jsx)(oe,{children:"Loading\u2026"}):hsSel&&!pl?(0,s.jsx)(oe,{children:"No qualifying players for "+String(hsSel.a)+"\u2013"+String(hsSel.b)+" (players need a confirmed rating, at least 50% of the team's available minutes in a season in that range, must have played at least two seasons at this school, and must have played four seasons at this school or finished their college career here)."}):pl?(0,s.jsxs)("div",{className:"best-xi",children:[(0,s.jsx)("style",{children:`.best-xi .best-xi-pitch { aspect-ratio: auto; min-height: 0; }
 .best-xi .best-xi-box { flex: 1 1 auto; justify-content: flex-start; padding-bottom: 0; }
 .best-xi .best-xi-box:not(.has-subs) { justify-content: center; }
 .best-xi .best-xi-subs {
